@@ -1,0 +1,32 @@
+
+# Web Framework
+Django=5.0
+
+# AI Agent Orchestration
+langgraph
+langchain
+langchain-ollama
+ollama
+
+# Financial Data Retrieval
+yfinance
+requests
+feedparser
+
+# Data Processing
+pandas
+numpy
+
+# Data Visualization
+plotly
+matplotlib
+
+# PDF Report Generation
+reportlab
+
+# Environment Configuration
+python-dotenv
+
+# Testing
+pytest
+pytest-django

@@ -1,0 +1,164 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ page_title }} | FinResearch</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}?v=17">
+</head>
+
+<body>
+<div class="dashboard-container">
+
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">FR</div>
+            <div>
+                <h2>FinResearch</h2>
+                <p>AI Research Assistant</p>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav">
+            <p class="nav-heading">WORKSPACE</p>
+
+            <a href="{% url 'dashboard' %}" class="nav-link">
+                <span>▦</span> Dashboard
+            </a>
+
+            <a href="{% url 'dashboard' %}#researchForm" class="nav-link">
+                <span>⌕</span> New Research
+            </a>
+
+            <a href="{% url 'saved_reports' %}" class="nav-link">
+                <span>▣</span> Saved Reports
+            </a>
+        </nav>
+
+        <div class="sidebar-footer">
+            <div class="user-avatar">U</div>
+            <div>
+                <h4>Research User</h4>
+                <p>Financial Analyst</p>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div class="topbar-title">
+                <h2>{{ page_title }}</h2>
+                <p>{{ page_description }}</p>
+            </div>
+        </header>
+
+        <section class="dashboard-content">
+
+            <div class="welcome-section">
+                <div>
+                    <h1>{{ page_title }}</h1>
+                    <p>{{ page_description }}</p>
+                </div>
+            </div>
+
+            <section class="panel activity-panel">
+
+                <div class="panel-heading">
+                    <div>
+                        <h2>{{ page_title }}</h2>
+                        <p>{{ page_description }}</p>
+                    </div>
+                </div>
+
+                {% for item in records %}
+
+                    <div class="news-item">
+
+                        {% if page_type == "companies" %}
+
+                            <strong>
+                                {{ item.company_name|default:item.research_topic }}
+                            </strong>
+
+                            {% if item.symbol %}
+                                <p>Symbol: {{ item.symbol }}</p>
+                            {% endif %}
+
+                            <p>
+                                Last researched:
+                                {{ item.created_at|date:"d M Y, H:i" }}
+                            </p>
+
+                        {% elif page_type == "reports" %}
+
+                            <strong>
+                                {{ item.company_name|default:item.research_topic }}
+                            </strong>
+
+                            <p>{{ item.get_research_type_display }}</p>
+
+                            <p>
+                                Generated:
+                                {{ item.created_at|date:"d M Y, H:i" }}
+                            </p>
+
+                            <a
+                                href="{% url 'download_report' item.id %}"
+                                class="download-button">
+                                Download PDF
+                            </a>
+
+                        {% else %}
+
+                            <strong>{{ item.research_topic }}</strong>
+
+                            <p>{{ item.get_research_type_display }}</p>
+
+                            <p>
+                                Date:
+                                {{ item.created_at|date:"d M Y, H:i" }}
+                            </p>
+
+                            <p>Status: {{ item.status }}</p>
+
+                            {% if item.report_path %}
+                                <a
+                                    href="{% url 'download_report' item.id %}"
+                                    class="download-button">
+                                    Download PDF
+                                </a>
+                            {% endif %}
+
+                        {% endif %}
+
+                    </div>
+
+                {% empty %}
+
+                    <div class="empty-state">
+                        <h3>No Records Available</h3>
+                        <p>There is no saved information to display yet.</p>
+                    </div>
+
+                {% endfor %}
+
+            </section>
+
+            <a href="{% url 'dashboard' %}" class="back-link">
+                ← Back to Dashboard
+            </a>
+
+        </section>
+
+        <footer class="footer">
+            Financial Research Assistant |
+            AI-Powered Financial Research
+        </footer>
+
+    </main>
+</div>
+</body>
+</html>

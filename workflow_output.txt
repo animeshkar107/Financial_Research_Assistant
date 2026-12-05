@@ -1,0 +1,110 @@
+
+========== FINANCIAL RESEARCH WORKFLOW ==========
+Company: AAPL
+[STARTED] Data Retrieval Agent: Retrieving company information and historical data.
+[COMPLETED] Data Retrieval Agent: Company data retrieved successfully.
+[STARTED] Metrics Analysis Agent: Analysing historical financial metrics.
+[COMPLETED] Metrics Analysis Agent: Financial metrics analysed successfully.
+[STARTED] News Research Agent: Retrieving financial news.
+[COMPLETED] News Research Agent: Retrieved 10 articles.
+[STARTED] AI News Analysis: Analysing retrieved financial news.
+[COMPLETED] AI News Analysis: News analysis completed successfully.
+
+========== WORKFLOW FINISHED ==========
+Final Status: completed
+
+========== RESEARCH RESULTS ==========
+Company: AAPL
+Workflow Status: completed
+
+--- FINANCIAL METRICS ---
+success: True
+symbol: AAPL
+company_name: Apple Inc.
+starting_price: 283.1
+latest_price: 354.0
+total_return_percent: 25.04
+highest_price: 358.54
+lowest_price: 246.63
+average_daily_volume: 47916989.24
+annualized_volatility_percent: 25.02
+moving_average_50: 343.83
+moving_average_200: 305.28
+
+--- NEWS ARTICLES ---
+Headline: Is Jensen Huang's week in Washington a clearing event?
+Source: Yahoo Finance Video
+URL: https://finance.yahoo.com/video/is-jensen-huangs-week-in-washington-a-clearing-event-185517801.html
+
+Headline: Ranking the Best "Magnificent Seven" Stocks to Buy for 2027. Here's My No. 5 Pick.
+Source: Motley Fool
+URL: https://www.fool.com/investing/2026/11/30/ranking-the-best-magnificent-seven-stocks-to-buy-for-2027-here-s-my-no-5-pick/
+
+Headline: Ranking the Best "Magnificent Seven" Stocks to Buy for 2027. Here's My No. 6 Pick.
+Source: Motley Fool
+URL: https://www.fool.com/investing/2026/11/30/ranking-the-best-magnificent-seven-stocks-to-buy-for-2027-here-s-my-no-6-pick/
+
+Headline: QQQE’s Equal-Weight Nasdaq Gave Up $81,210 on $300,000 Against QQQ Over Five Years
+Source: 24/7 Wall St.
+URL: https://247wallst.com/investing/etf/2026/11/30/qqqes-equal-weight-nasdaq-gave-up-81210-on-300000-against-qqq-over-five-years/
+
+Headline: Why Moving Fast is the Secret
+Source: My First Million
+URL: https://myfirstmillion.videonest.co/videos/2509689/why-moving-fast-is-the-secret-aJRtLCdOT4
+
+Headline: Apple Inc. (AAPL) is Officially the #12 Stock Among Hedge Funds
+Source: Insider Monkey
+URL: https://finance.yahoo.com/markets/stocks/articles/apple-inc-aapl-officially-12-224514330.html
+
+Headline: Michael Burry Plans To Bet Against PANW and CRWD, While Revealing 10 Short Positions
+Source: Stocktwits
+URL: https://stocktwits.com/news-articles/markets/equity/michael-burry-plans-to-bet-against-panw-and-crwd-while-revealing-10-short-positions/cNR4AKTR98O
+
+Headline: 3 AI Stocks Retail Investors May Watch If SpaceX And Tesla Merge
+Source: Simply Wall St.
+URL: https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-retail-investors-200959692.html
+
+Headline: Should Buy Rating Require Action From Coinbase (COIN) Investors?
+Source: Simply Wall St.
+URL: https://finance.yahoo.com/markets/stocks/articles/buy-rating-require-action-coinbase-190837327.html
+
+Headline: Apple Partners With CNN, BBC and AP to Upgrade Siri AI
+Source: GuruFocus.com
+URL: https://finance.yahoo.com/technology/ai/articles/apple-partners-cnn-bbc-ap-175623965.html
+
+
+--- AI NEWS ANALYSIS ---
+**1. Company‑specific developments**  
+- **Apple Inc. (AAPL) ranks #12 among hedge‑fund‑favorite stocks.**  
+  *Source: Insider Monkey*  
+
+- **Apple partners with CNN, BBC and AP to upgrade its Siri AI assistant.**  
+  *Source: GuruFocus.com*  
+
+**2. Positive news**  
+- **Apple’s Siri AI upgrade through partnerships with major media outlets (CNN, BBC, AP).**  
+  *Source: GuruFocus.com* – The collaboration expands Siri’s capabilities and hints at future monetization opportunities, which is a favorable development for the company.  
+
+**3. Negative news**  
+- *No Apple‑specific negative news was found in the supplied articles.*  
+
+**4. Neutral news**  
+- **Apple’s placement at #12 in the quarterly ranking of the 30 most popular stocks among hedge funds.**  
+  *Source: Insider Monkey* – This is a factual ranking with no explicit positive or negative implication.  
+
+**5. Potential business implications**  
+- **Siri AI partnership:** By teaming with established media brands, Apple may improve the relevance and utility of Siri, potentially driving higher usage, subscription revenue, or advertising opportunities in its AI services.  
+- **Hedge‑fund popularity ranking:** Being among the top‑12 stocks held by hedge funds suggests continued institutional confidence, which could help support share price stability and provide a favorable perception among investors.  
+
+**6. Overall news sentiment**  
+- The Apple‑related coverage is **neutral to positive**. There are no negative statements about Apple in the provided sources; the only substantive Apple news (the Siri partnership) is clearly positive, while the ranking is a neutral factual statement. Consequently, the overall sentiment toward Apple in this set of articles is **positive/neutral**.
+
+--- EXECUTION LOGS ---
+{'agent': 'Data Retrieval Agent', 'status': 'STARTED', 'message': 'Retrieving company information and historical data.', 'timestamp': '2026-12-01T11:52:49.071433'}
+{'agent': 'Data Retrieval Agent', 'status': 'COMPLETED', 'message': 'Company data retrieved successfully.', 'timestamp': '2026-12-01T11:52:55.148837'}
+{'agent': 'Metrics Analysis Agent', 'status': 'STARTED', 'message': 'Analysing historical financial metrics.', 'timestamp': '2026-12-01T11:52:55.148837'}
+{'agent': 'Metrics Analysis Agent', 'status': 'COMPLETED', 'message': 'Financial metrics analysed successfully.', 'timestamp': '2026-12-01T11:52:55.154375'}
+{'agent': 'News Research Agent', 'status': 'STARTED', 'message': 'Retrieving financial news.', 'timestamp': '2026-12-01T11:52:55.154375'}
+{'agent': 'News Research Agent', 'status': 'COMPLETED', 'message': 'Retrieved 10 articles.', 'timestamp': '2026-12-01T11:52:57.842012'}
+{'agent': 'AI News Analysis', 'status': 'STARTED', 'message': 'Analysing retrieved financial news.', 'timestamp': '2026-12-01T11:52:57.842012'}
+{'agent': 'AI News Analysis', 'status': 'COMPLETED', 'message': 'News analysis completed successfully.', 'timestamp': '2026-12-01T11:53:13.951790'}
